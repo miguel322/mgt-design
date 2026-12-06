@@ -157,7 +157,7 @@ pub(crate) fn show(app: &mut DesignApp, ui: &mut egui::Ui) {
             if rt.managed_window_open {
                 let tr = |s: &str| crate::i18n::tr(&app.ui.language, s).to_string();
                 let message = tr("Updates are managed by {who}.").replace("{who}", who);
-                rt.managed_window_open = message_dialog(&ctx, "updates_managed_dialog", tr("DesignCraft Updates"), message, tr("OK"));
+                rt.managed_window_open = message_dialog(&ctx, "updates_managed_dialog", tr("MGT Design Updates"), message, tr("OK"));
             }
             return;
         }
@@ -191,7 +191,7 @@ pub(crate) fn show(app: &mut DesignApp, ui: &mut egui::Ui) {
     if app.updates_rt.manual_window_open {
         let tr = |s: &str| crate::i18n::tr(&app.ui.language, s).to_string();
         let message = tr("Update check is not supported in the web browser.");
-        app.updates_rt.manual_window_open = message_dialog(&ctx, "updates_web_dialog", tr("DesignCraft Updates"), message, tr("OK"));
+        app.updates_rt.manual_window_open = message_dialog(&ctx, "updates_web_dialog", tr("MGT Design Updates"), message, tr("OK"));
     }
 }
 

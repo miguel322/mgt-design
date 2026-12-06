@@ -3430,13 +3430,13 @@ pub(super) const TABLE: &[(&str, [&str; 5])] = &[
         ],
     ),
     (
-        "discord.gg/artcraft — help, feedback and show-and-tell",
+        "MGT Softwares — help, feedback and show-and-tell",
         [
-            "discord.gg/artcraft — help, feedback and show-and-tell",
-            "discord.gg/artcraft : aide, retours et présentation de vos créations",
-            "discord.gg/artcraft — help, feedback and show-and-tell",
-            "discord.gg/artcraft — help, feedback and show-and-tell",
-            "discord.gg/artcraft — 帮助、反馈和展示",
+            "MGT Softwares — help, feedback and show-and-tell",
+            "MGT Softwares : aide, retours et présentation de vos créations",
+            "MGT Softwares — help, feedback and show-and-tell",
+            "MGT Softwares — help, feedback and show-and-tell",
+            "MGT Softwares — 帮助、反馈和展示",
         ],
     ),
     (
@@ -4382,7 +4382,7 @@ pub(super) const TABLE: &[(&str, [&str; 5])] = &[
         "Include Stroke Weight",
         ["Include Stroke Weight", "Inclure l'épaisseur du contour", "Include Stroke Weight", "Include Stroke Weight", "包含描边粗细"],
     ),
-    ("Join our Discord", ["Join our Discord", "Rejoindre notre Discord", "Join our Discord", "Join our Discord", "加入我们的 Discord 社区"]),
+    ("MGT Support (@mgtcomputers)", ["MGT Support (@mgtcomputers)", "Rejoindre notre Discord", "MGT Support (@mgtcomputers)", "MGT Support (@mgtcomputers)", "加入我们的 Discord 社区"]),
     ("Keep Violations", ["Keep Violations", "Infractions d'enchaînement", "Keep Violations", "Keep Violations", "保持选项违规"]),
     (
         "Overprint [Black] Swatch at 100%",

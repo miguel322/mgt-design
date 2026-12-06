@@ -15,8 +15,8 @@ const FOLDER_ONLY_ENTRIES: &[&str] = &["Recovery", "logs"];
 pub fn spec() -> AppProfileSpec {
     AppProfileSpec {
         app_id: "designcraft",
-        display_name: "DesignCraft",
-        stable_dir_names: &["DesignCraft", "designcraft"],
+        display_name: "MGT Design",
+        stable_dir_names: &["MGT Design", "designcraft"],
         stable_package_id: designcraft_ui_egui::channel::APP_ID,
         nightly_package_id: designcraft_ui_egui::channel::NIGHTLY_PACKAGE_ID,
         profile_root_env: None,
@@ -59,7 +59,7 @@ fn extra_forbidden_roots_with(env: impl Fn(&str) -> Option<OsString>) -> Vec<Pat
 
     #[cfg(target_os = "macos")]
     {
-        let mut roots = vec![PathBuf::from("/Applications/DesignCraft.app")];
+        let mut roots = vec![PathBuf::from("/Applications/MGT Design.app")];
         if let Some(home) = abs_env(&env, "HOME") {
             let library = home.join("Library");
             roots.push(library.join("Preferences/DesignCraft.plist"));

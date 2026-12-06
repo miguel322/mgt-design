@@ -24,7 +24,7 @@ pub fn version_query(args: &[OsString]) -> bool {
 pub fn version_line(flavor: BuildFlavor, stable: &str, version: &str) -> String {
     match flavor {
         BuildFlavor::Stable => stable.to_owned(),
-        BuildFlavor::NightlyV1 => format!("DesignCraft {version} (nightly-v1)"),
+        BuildFlavor::NightlyV1 => format!("MGT Design {version} (nightly-v1)"),
     }
 }
 
