@@ -318,7 +318,7 @@ fn report_launch_profile_error(error: &str) {
     if refusal_dialog(build_flavor::COMPILED, desktop_session(), cfg!(target_os = "macos")) {
         // Before any window exists, so this is not the in-frame dialog clippy.toml forbids.
         let _ = rfd::MessageDialog::new()
-            .set_title("DesignCraft Nightly")
+            .set_title("MGT Design Nightly")
             .set_description(error)
             .set_level(rfd::MessageLevel::Error)
             .set_buttons(rfd::MessageButtons::Ok)
@@ -613,7 +613,7 @@ fn main() -> std::process::ExitCode {
                 app.install_framework(&cc.egui_ctx);
                 if nightly {
                     // Installed and updated by the Launcher: never check the stable feed from here.
-                    app.set_updates_managed(Some("ArtCraft Launcher"));
+                    app.set_updates_managed(Some("MGT Client"));
                 } else {
                     app.set_startup_update_check(true);
                 }
