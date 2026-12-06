@@ -31,7 +31,7 @@ jobs:
         working-directory: src
         env:
           CRAFT_FONTS_DIR: ${{ github.workspace }}/craft-fonts
-        run: cargo build --release --bin designcraft
+        run: cargo build --release --locked --bin designcraft
       - name: Package portable ZIP
         shell: pwsh
         run: |
@@ -63,8 +63,8 @@ jobs:
         env:
           CRAFT_FONTS_DIR: ${{ github.workspace }}/craft-fonts
         run: |
-          cargo build --release --bin designcraft --target aarch64-apple-darwin
-          cargo build --release --bin designcraft --target x86_64-apple-darwin
+          cargo build --release --locked --bin designcraft --target aarch64-apple-darwin
+          cargo build --release --locked --bin designcraft --target x86_64-apple-darwin
           mkdir -p "../dist/MGT Design.app/Contents/MacOS" "../dist/MGT Design.app/Contents/Resources"
           lipo -create -output "../dist/MGT Design.app/Contents/MacOS/designcraft" \
             "target/aarch64-apple-darwin/release/designcraft" \
